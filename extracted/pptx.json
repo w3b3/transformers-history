@@ -1,0 +1,272 @@
+{
+  "source": "Transformers de 2017 à Caixa-Preta da IA Moderna.pptx",
+  "slide_count": 9,
+  "fonts": [
+    "Inter",
+    "Inter SemiBold",
+    "Space Grotesk",
+    "Space Grotesk Medium",
+    "Space Grotesk SemiBold"
+  ],
+  "colors": [
+    "#000000",
+    "#1A1A1A",
+    "#1D3557",
+    "#595959",
+    "#DCDCC6",
+    "#E63946",
+    "#E8E8E2",
+    "#F4F4F0",
+    "#FFFFFF"
+  ],
+  "media_files": [
+    "image16.jpg",
+    "image4.jpg",
+    "image7.jpg",
+    "image9.jpg"
+  ],
+  "slides": [
+    {
+      "index": 1,
+      "blocks": [
+        "SWISS DATAISM // ESSAY 01",
+        "2017 — PRESENT",
+        "Dos Transformers\nde 2017 à\n\"Caixa-Preta\"\nda IA Moderna\nA evolução da arquitetura que revolucionou a Inteligência Artificial",
+        "PARADIGMA DA ATENÇÃO DA IA\nAnálise estrutural da transição de modelos interpretáveis de auto-atenção para sistemas opacos de grande escala.",
+        "FIG 01. COMPUTING ARCHITECTURE // SYSTEM LOGIC & DATA FLOW",
+        "ESTRUTURA\nAttention Layer",
+        "VETOR DE ENTRADA\nMulti-Head Self-Attn",
+        "ESTADO MODERNO\nEmergent Opacity"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Inter SemiBold",
+        "Space Grotesk",
+        "Space Grotesk Medium",
+        "Space Grotesk SemiBold"
+      ],
+      "colors": [
+        "#1A1A1A",
+        "#1D3557",
+        "#595959",
+        "#DCDCC6",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 2,
+      "blocks": [
+        "Pergunta 1\nQual é o artigo fundador dos Transformers?\nPara compreender a revolução atual da Inteligência Artificial, precisamos retornar à sua origem arquitetônica. Antes de 2017, o processamento de linguagem natural dependia fortemente de redes neurais recorrentes (RNNs) e redes convolucionais, que processavam informações sequencialmente, palavra por palavra. Isso limitava severamente a velocidade de treinamento e a capacidade de entender contextos longos.\nA questão central que introduz a nossa jornada é identificar qual foi o documento acadêmico exato que rompeu com esse paradigma, introduzindo o mecanismo de atenção pura que permitiu o processamento paralelo de sequências inteiras. Qual foi a pesquisa original que serviu de fundação matemática para os modelos modernos, e como ela se diferencia de estudos posteriores que também levam o nome de 'Foundation Transformers'?"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Space Grotesk",
+        "Space Grotesk Medium"
+      ],
+      "colors": [
+        "#1D3557",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 3,
+      "blocks": [
+        "HISTÓRIA & EVOLUÇÃO DAS ARQUITETURAS DE IA\nO Artigo Fundador vs. Foundation Transformers (2022)",
+        "Attention Is All You Need (2017)\nAshish Vaswani et al. (Google)",
+        "O Documento Histórico\nA ideia central deste artigo fundador foi a substituição completa das redes neurais recorrentes (RNNs) e convoluções por mecanismos puros de atenção.\nComponentes Principais\n• Configuração Encoder-Decoder\n• Multi-Head Self-Attention e Atenção Cruzada\n• Codificação Posicional e Camadas Feed-Forward\nImpacto Imediato\nAcelerou drasticamente o treinamento ao permitir processamento paralelo e tornou-se a espinha dorsal de sistemas modernos como BERT e GPT.",
+        "Foundation Transformers (2022)\nHongyu Wang et al. (Variante Magneto)",
+        "Não é o criador da arquitetura original, mas uma evolução focada em estabilidade em tarefas multimodais.\nAdiciona Sub-LayerNorm às subcamadas e utiliza inicialização no estilo DeepNet para manter o treinamento estável em escalas maiores e maiores taxas de aprendizado.",
+        "FIG 1. MATRIZES E FLUXO DO MECANISMO DE ATENÇÃO"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Inter SemiBold",
+        "Space Grotesk",
+        "Space Grotesk Medium"
+      ],
+      "colors": [
+        "#000000",
+        "#1A1A1A",
+        "#1D3557",
+        "#595959",
+        "#DCDCC6",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 4,
+      "blocks": [
+        "PERGUNTA 02",
+        "Em que momento o documento diz que o funcionamento é uma grande incógnita?",
+        "A Visão Atual da \"Caixa-Preta\"\nLíderes de IA, como Dario Amodei (CEO da Anthropic no 60 Minutes), comparam o desenvolvimento de redes neurais a cultivar uma planta ou estudar um cérebro, sugerindo um processo insondável.",
+        "A Investigação do Artigo Original\nSerá que o artigo de 2017 já declarava o modelo incompreensível, ou os pesquisadores do Google entendiam perfeitamente a matemática de sua criação e o mistério surgiu depois?"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Space Grotesk"
+      ],
+      "colors": [
+        "#1D3557",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 5,
+      "blocks": [
+        "EVOLUÇÃO E COMPLEXIDADE DOS MODELOS\nA Receita Matemática (2017) vs. O Cérebro Cultivado",
+        "A RECEITA MATEMÁTICA (2017)\nO artigo \"Attention Is All You Need\" descreve uma receita de regras matemáticas puras, determinísticas e exatas. Baseadas em multiplicação de matrizes e camadas de atenção, seu funcionamento no papel é 100% conhecido.\nO CÉREBRO CULTIVADO (ESCALA ATUAL)\nNão se programa a inteligência linha por linha. Inserem-se trilhões de dados na estrutura matemática base. O modelo se torna uma \"caixa-preta\" devido à auto-organização de bilhões de parâmetros, gerando fenômenos emergentes e conexões impossíveis de rastrear.",
+        "INTERPRETABILIDADE MECANÍSTICA\nUma espécie de \"neurociência da IA\" dedicada a mapear como esses modelos realmente pensam por dentro, decifrando a auto-organização interna e as habilidades imprevistas de raciocínio ou código.",
+        "\"Não se programa a inteligência linha por linha; em vez disso, cria-se a estrutura matemática básica e inserem-se trilhões de dados.\"\n— DARIO AMODEI",
+        "FIG 1. ABSTRAÇÃO DE NÓS DE ATENÇÃO E CAIXA-PRETA"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Inter SemiBold",
+        "Space Grotesk",
+        "Space Grotesk Medium"
+      ],
+      "colors": [
+        "#000000",
+        "#1A1A1A",
+        "#1D3557",
+        "#595959",
+        "#DCDCC6",
+        "#E63946",
+        "#E8E8E2",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 6,
+      "blocks": [
+        "PERGUNTA 3",
+        "Como o modelo ajusta bilhões de parâmetros por conta própria?\nE isso está no artigo original?",
+        "Sabemos que os modelos modernos de Inteligência Artificial não são programados com regras rígidas de lógica condicional para cada tarefa específica. Em vez disso, eles dependem de uma vasta rede de parâmetros matemáticos que se calibram autonomamente para processar e gerar informações complexas.\nIsso nos leva a uma questão crucial sobre a mecânica do Aprendizado Profundo (Deep Learning): como exatamente um modelo consegue ajustar bilhões ou até trilhões de parâmetros numéricos por conta própria para encontrar padrões coerentes na linguagem humana?\nE, mais importante para a nossa análise histórica, esse processo de auto-organização em escala massiva, capaz de gerar conceitos abstratos, já estava detalhado e previsto no artigo original de 2017, ou o documento fundador abordava apenas a mecânica superficial do treinamento inicial?"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Space Grotesk",
+        "Space Grotesk Medium"
+      ],
+      "colors": [
+        "#1D3557",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 7,
+      "blocks": [
+        "Etapas do Aprendizado Profundo: O Mecanismo dos Parâmetros",
+        "1",
+        "Parâmetros & Mesa de Som\nO artigo de 2017 previa 213M de parâmetros. Hoje, centenas de bilhões ajustáveis atuam como \"botões de volume\" em uma mesa de som gigante.",
+        "2",
+        "Tentativa, Erro e Backpropagation\nO sistema testa a próxima palavra; ao errar, uma fórmula calcula o erro e retrocede pela rede (backpropagation), girando levemente os botões.",
+        "3",
+        "Emergência de Conceitos\nEm megaescala, o modelo cria autonomamente grupos de parâmetros para conceitos abstratos como gramática, lógica e ironia, sem supervisão.",
+        "FIG 1. DIAGRAMA TÉCNICO DE AJUSTE DE PARÂMETROS E MINIMIZAÇÃO DE PERDA."
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Space Grotesk",
+        "Space Grotesk Medium"
+      ],
+      "colors": [
+        "#1A1A1A",
+        "#1D3557",
+        "#595959",
+        "#DCDCC6",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 8,
+      "blocks": [
+        "PERGUNTA 4",
+        "O que mudou do artigo de 2017 até os modelos gigantes de hoje?",
+        "A evolução da Inteligência Artificial nos últimos anos tem sido exponencial e transformadora. Saímos de sistemas experimentais focados em tarefas únicas, como a simples tradução de idiomas, para assistentes de inteligência geral capazes de raciocinar, escrever códigos complexos, analisar dados e interagir de forma quase humana.",
+        "Diante desse salto monumental de capacidade, precisamos investigar os bastidores técnicos dessa evolução. O que mudou fundamentalmente da arquitetura básica descrita no artigo de 2017 até os modelos gigantes e onipresentes de hoje, como Claude, GPT e Gemini?\nEssa transição ocorreu devido à invenção de uma fórmula matemática completamente nova e secreta, ou foi impulsionada por mudanças radicais na escala, nos métodos de treinamento e na forma como a arquitetura original passou a ser aplicada e refinada?"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Inter SemiBold",
+        "Space Grotesk"
+      ],
+      "colors": [
+        "#1D3557",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "index": 9,
+      "blocks": [
+        "ARQUITETURA DE INTELIGÊNCIA & ESCALA\nA Evolução dos Transformers: 2017 vs. Modelos Atuais",
+        "MATRIZ COMPARATIVA DE ESCALA",
+        "ORIGINAL (2017)",
+        "MODELOS ATUAIS",
+        "OBJETIVO\nSimples Tradutor",
+        "OBJETIVO\nAssistente Geral Universal",
+        "PARÂMETROS\n213 Milhões",
+        "PARÂMETROS\nCentenas de B a Trilhões",
+        "DADOS DE TREINO\nMilhões de frases",
+        "DADOS DE TREINO\nTrilhões de palavras",
+        "TREINO / RECURSOS\n3,5 dias em 8 GPUs",
+        "TREINO / RECURSOS\nMeses em 10k+ Superchips",
+        "ARQUITETURA\nEncoder-Decoder",
+        "ARQUITETURA & ALINHAMENTO\nDecoder-only + RLHF",
+        "4 VIRADAS DE CHAVE FUNDAMENTAIS",
+        "1",
+        "Leis de Escala: Elevam a inteligência em linha reta ao aumentar tamanho, dados e computação.",
+        "2",
+        "Previsor Universal: Uso exclusivo da metade Decoder transformou o modelo em gerador de texto.",
+        "3",
+        "Pós-Treinamento (RLHF): Ensina boas maneiras, lógica e raciocínio passo a passo pós-treino.",
+        "4",
+        "Multimodalidade: Imagens, áudios e vídeos unificados em tokens na mesma engrenagem.",
+        "GRÁFICO CONCEITUAL: LEIS DE ESCALA (SCALING LAWS N^α)",
+        "2017 (213M)",
+        "ATUALIDADE (1T+)",
+        "COMPUTAÇÃO & DADOS (FLOPs)",
+        "CAPACIDADE"
+      ],
+      "speaker_notes": "",
+      "fonts": [
+        "Inter",
+        "Inter SemiBold",
+        "Space Grotesk"
+      ],
+      "colors": [
+        "#000000",
+        "#1A1A1A",
+        "#1D3557",
+        "#595959",
+        "#DCDCC6",
+        "#E63946",
+        "#F4F4F0",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

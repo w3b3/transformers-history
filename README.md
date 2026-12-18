@@ -16,17 +16,28 @@ Migrar a apresentação de um PDF/Slides estático para um fluxo **HTML-first** 
 
 ## Estrutura do Projeto
 
-- `source/` — PDF original exportado do Google Slides (baseline v1, 9 slides).
-- `extracted/` — Conteúdo já extraído do PDF para servir de base na conversão para HTML:
-  - `extracted/slides.md` — Texto completo dos 9 slides, normalizado (sem artefatos de fonte do Google Slides).
+- `source/` — Exports originais do Google Slides (`.pdf` e `.pptx`, baseline v1, 9 slides).
+- `extracted/` — Conteúdo já extraído para servir de base na conversão para HTML:
+  - `extracted/pptx.json` — Texto estruturado por bloco, *speaker notes*, fontes (`Space Grotesk` + `Inter`) e paleta exata extraídos do `.pptx`.
+  - `extracted/pptx-media/` — Ilustrações originais (`.jpg`) extraídas diretamente do `.pptx`.
+  - `extracted/slides.md` — Texto completo dos 9 slides normalizado a partir do PDF.
   - `extracted/renders/` — Renders PNG em 150 DPI (`slide-1.png` a `slide-9.png`) para referência visual fiel de layout e hierarquia.
-  - `extracted/images/` — Ilustrações embutidas em alta resolução extraídas do PDF (filtrando bordas/divisores decorativos).
+  - `extracted/images/` — Imagens embutidas extraídas do PDF.
+- `scripts/extract_pptx.py` — Extrator sem dependências externas (`zipfile` + XML) para `.pptx`.
 - `scripts/extract_pdf.py` — Script determinístico para re-extrair texto, renders e imagens de qualquer novo export PDF.
 - `slides/` *(próxima iteração)* — Apresentação em HTML/CSS/JS reutilizável.
 
 ## Como Extrair e Atualizar o Conteúdo
 
-### A partir de um PDF local (já funcionando)
+### A partir do `.pptx` (recomendado — sem dependências externas)
+
+```bash
+python3 scripts/extract_pptx.py "source/Transformers de 2017 à Caixa-Preta da IA Moderna.pptx"
+```
+
+Isso regenera `extracted/pptx.json` (blocos de texto, notas do apresentador, fontes e cores exatas) e `extracted/pptx-media/`.
+
+### A partir de um PDF local (para renders PNG de referência)
 
 Requer `poppler` (`pdftotext`, `pdftoppm`, `pdfimages`) e `python3`:
 
