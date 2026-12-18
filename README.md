@@ -25,7 +25,7 @@ Migrar a apresentação de um PDF/Slides estático para um fluxo **HTML-first** 
   - `extracted/images/` — Imagens embutidas extraídas do PDF.
 - `scripts/extract_pptx.py` — Extrator sem dependências externas (`zipfile` + XML) para `.pptx`.
 - `scripts/extract_pdf.py` — Script determinístico para re-extrair texto, renders e imagens de qualquer novo export PDF.
-- `slides/` *(próxima iteração)* — Apresentação em HTML/CSS/JS reutilizável.
+- `slides/` — Apresentação HTML/CSS/JS 16:9 reutilizável (`index.html`, `styles.css`, `deck.js`, `assets/`), pronta para apresentação no navegador e exportação limpa para PDF.
 
 ## Como Extrair e Atualizar o Conteúdo
 
@@ -55,9 +55,26 @@ O link atual do Google Slides exige autenticação. Para trazer atualizações d
 - **Opção B (com notas do apresentador e objetos estruturados):** Exporte como **Microsoft PowerPoint (.pptx)** (`Arquivo → Fazer download → .pptx`) para extrair texto, speaker notes e imagens originais via `python-pptx`.
 - **Opção C (via CLI):** Se o compartilhamento for alterado para *"Qualquer pessoa com o link pode ver"*, o export direto funciona via `curl -L "https://docs.google.com/presentation/d/1ekfxY9O47AFonneB41J-0AI3kCILv1u9tK-VnluHRF8/export/pdf" -o source/latest.pdf`.
 
+## Como Apresentar e Exportar para PDF
+
+```bash
+python3 -m http.server 8765 --directory slides
+```
+
+Abra `http://localhost:8765/`:
+- **Navegação:** setas (`←`/`→`), `Espaço`, `Home`/`End`, sincronização por URL (`#slide-01`..`#slide-09`).
+- **Grade de slides:** tecla `O` (ou botão `⊞` no canto inferior direito).
+- **Exportar PDF (16:9, 1 slide por página):** botão `PDF` (`Cmd/Ctrl + P` com gráficos de fundo ativados) ou via Chrome headless:
+  ```bash
+  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" \
+    --headless=new --no-pdf-header-footer \
+    --print-to-pdf=dist/transformers-history.pdf \
+    http://127.0.0.1:8765/
+  ```
+
 ## Próximas Iterações
 
-- [ ] Converter os 9 slides de `extracted/slides.md` + `extracted/renders/` para um deck HTML/CSS 16:9 reutilizável em `slides/index.html`.
-- [ ] Substituir diagramas rasterizados/cortados (ex.: matrizes de atenção no Slide 3, gráfico de *Scaling Laws* no Slide 9) por SVGs vetoriais nítidos.
-- [ ] Adicionar navegação por teclado, modo apresentador e exportação automatizada HTML → PDF.
+- [x] Converter os 9 slides de `extracted/pptx.json` + `extracted/renders/` para um deck HTML/CSS 16:9 reutilizável em `slides/index.html`.
+- [x] Substituir diagramas rasterizados/cortados (matrizes de atenção no Slide 3, gráfico de *Scaling Laws* no Slide 9) por SVGs vetoriais nítidos.
+- [x] Adicionar navegação por teclado, modo grade (`O`) e exportação automatizada HTML → PDF (9 páginas exatas em 16:9).
 - [ ] Revisar rigor técnico, narrativa e ritmo dos slides com base nas novas melhorias planejadas.
