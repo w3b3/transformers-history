@@ -5,10 +5,10 @@ Instructions for agents iterating on the presentation **Dos Transformers de 2017
 ## Source of Truth & Context Pointers
 
 - **Upstream Google Slides:** `https://docs.google.com/presentation/d/1ekfxY9O47AFonneB41J-0AI3kCILv1u9tK-VnluHRF8/edit` (private; requires login).
-- **Extracted baseline copy:** Read `extracted/slides.md` when drafting, editing, or porting slide text from the v1 deck.
+- **Extracted baseline copy:** Read `extracted/pptx.json` (structured text blocks, speaker notes, exact fonts/colors) or `extracted/slides.md` when drafting, editing, or porting slide text from the v1 deck.
 - **Visual baseline:** Inspect `extracted/renders/slide-N.png` before recreating or refining slide `N` in HTML so layout hierarchy and proportions stay grounded.
-- **Reusable raster figures:** Check `extracted/images/` before regenerating illustrations; prefer crisp inline SVG over raster for diagrams, matrices, and charts.
-- **Re-extraction:** Run `python3 scripts/extract_pdf.py <path-to-pdf>` whenever a new PDF snapshot lands in `source/`. It normalizes Google Slides Private-Use-Area glyph artifacts (`\ue081`/`\ue082` → `()` and `\ue092` → `:`), renders 150 DPI PNGs, and filters out 2px divider strips from embedded images.
+- **Reusable raster figures:** Check `extracted/pptx-media/` (original uncropped PPTX JPEGs) and `extracted/images/` before regenerating illustrations; prefer crisp inline SVG over raster for diagrams, matrices, and charts.
+- **Re-extraction:** Run `python3 scripts/extract_pptx.py <path-to-pptx>` for `.pptx` exports (zero dependencies; emits `extracted/pptx.json` + `extracted/pptx-media/`) and `python3 scripts/extract_pdf.py <path-to-pdf>` for `.pdf` snapshots (normalizes PUA glyphs, renders 150 DPI PNGs).
 
 ## Target Architecture (HTML-First Deck)
 
@@ -23,7 +23,8 @@ Build and evolve the presentation as a self-contained, reusable HTML/CSS deck un
 
 Preserve this editorial system unless an issue explicitly asks to redesign it:
 
-- **Palette:** Warm off-white paper canvas (`#F4F4F0`), charcoal primary ink (`#1C1C1C`), Swiss vermilion accent (`#D63638`) for emphasis/data flow, deep navy (`#1B2B4B`) for secondary structural accents, muted stone hairlines (`rgba(28, 28, 28, 0.16)`).
+- **Palette (extracted from v1 PPTX):** Warm off-white paper canvas (`#F4F4F0`), subtle surface/grid (`#E8E8E2`, `#DCDCC6`), charcoal primary ink (`#1A1A1A`), muted secondary ink (`#595959`), Swiss vermilion accent (`#E63946`), deep navy structural accent (`#1D3557`).
+- **Typography (extracted from v1 PPTX):** `Space Grotesk` (headings, display titles, uppercase metadata) + `Inter` (body copy, lists, captions).
 - **Layout:** Exposed Swiss editorial grid with hairline outer frame, clean 2-column or 3-column rhythm, generous negative space, and uppercase technical metadata captions (`FIG 01. ...`, `SWISS DATAISM // ESSAY 01`).
 - **Diagrams:** Replace cropped or low-clarity raster diagrams (such as the clipped attention matrix on v1 Slide 3 and conceptual Scaling Laws chart on v1 Slide 9) with clean inline SVGs using the exact palette tokens.
 
